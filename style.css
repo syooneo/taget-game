@@ -1,0 +1,76 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f8f9fa;
+    font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    user-select: none;
+}
+
+h1 { color: #2d3436; margin-bottom: 10px; }
+
+.info-container {
+    display: flex;
+    gap: 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.high-score-wrap { color: #e67e22; }
+
+#combo-container {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: #e74c3c;
+    height: 60px;
+    margin-bottom: 5px;
+    opacity: 0;
+    transition: transform 0.1s ease, opacity 0.2s;
+}
+
+.combo-active {
+    opacity: 1 !important;
+}
+
+#game-area {
+    position: relative;
+    width: 500px;
+    height: 400px;
+    background-color: #ffffff;
+    border: 4px solid #3498db;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    cursor: crosshair;
+}
+
+.target, .bomb, .trap-heart {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+#start-btn {
+    margin-top: 25px;
+    padding: 12px 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+#start-btn:disabled { background-color: #bdc3c7; }
